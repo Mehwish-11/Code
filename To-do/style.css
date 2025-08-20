@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+:root {
+    --bg-color: #0d1b2a;
+    --secondary-bg: #132c5a;
+    --accent-color: #415a77;
+    --highlight-color: #104181;
+    --text-color: #e0e1dd;
+    --success-color: #4caf50;
+    --danger-color: #e63946;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--secondary-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px;
+    background: var(--accent-color);
+    text-align: center;
+}
+
+header h1 {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: var(--secondary-bg);
+    color: var(--text-color);
+}
+
+.task-input button {
+    background-color: var(--highlight-color);
+    border: none;
+    color:#e0e1dd;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.task-input button:hover {
+    background-color: var(--success-color);
+    color: white;
+}
+
+main {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+.task {
+    background-color: var(--accent-color);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+.task:hover {
+    transform: scale(1.02);
+}
+
+.task.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task span {
+    flex: 1;
+}
+
+.task button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--danger-color);
+    font-size: 1.2rem;
+    margin-left: 10px;
+}
+
+footer {
+    background-color: var(--accent-color);
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+}
